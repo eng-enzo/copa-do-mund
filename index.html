@@ -204,8 +204,11 @@
 
           <div class="card-footer">
             <div class="clip-controls hidden" id="clip-controls-1">
-              <button class="clip-mini-btn" id="yt-next-1" title="Trocar para outro vídeo/áudio caso bloqueado">🔁 Outro vídeo</button>
-              <button class="clip-mini-btn" id="yt-stop-1" title="Parar clipe">⏹ Fechar clipe</button>
+              <button class="clip-mini-btn" id="yt-back-1" title="Voltar 10s">⏪ -10s</button>
+              <button class="clip-mini-btn" id="yt-chorus-1" title="Ir para o refrão">🎯 Refrão</button>
+              <button class="clip-mini-btn" id="yt-fwd-1" title="Avançar 10s">⏩ +10s</button>
+              <button class="clip-mini-btn" id="yt-next-1" title="Trocar para outro clipe">🔁 Outro</button>
+              <button class="clip-mini-btn" id="yt-stop-1" title="Fechar clipe">⏹</button>
             </div>
             <button class="vote-btn vote-btn-1" id="vote-btn-1">
               <span class="vote-sub">TECLA 1 • CLIQUE PARA VOTAR</span>
@@ -261,8 +264,11 @@
 
           <div class="card-footer">
             <div class="clip-controls hidden" id="clip-controls-2">
-              <button class="clip-mini-btn" id="yt-next-2" title="Trocar para outro vídeo/áudio caso bloqueado">🔁 Outro vídeo</button>
-              <button class="clip-mini-btn" id="yt-stop-2" title="Parar clipe">⏹ Fechar clipe</button>
+              <button class="clip-mini-btn" id="yt-back-2" title="Voltar 10s">⏪ -10s</button>
+              <button class="clip-mini-btn" id="yt-chorus-2" title="Ir para o refrão">🎯 Refrão</button>
+              <button class="clip-mini-btn" id="yt-fwd-2" title="Avançar 10s">⏩ +10s</button>
+              <button class="clip-mini-btn" id="yt-next-2" title="Trocar para outro clipe">🔁 Outro</button>
+              <button class="clip-mini-btn" id="yt-stop-2" title="Fechar clipe">⏹</button>
             </div>
             <button class="vote-btn vote-btn-2" id="vote-btn-2">
               <span class="vote-sub">TECLA 2 • CLIQUE PARA VOTAR</span>
@@ -294,6 +300,9 @@
       </div>
 
       <div class="player-right">
+        <button id="btn-chorus-mode" class="chorus-mode-btn active" title="Alternar entre tocar só o refrão (35s) ou o clipe inteiro">
+          🎯 Só Refrão
+        </button>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="vol-icon"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
         <input type="range" id="player-volume" class="player-volume" min="0" max="1" step="0.05" value="0.7" />
         <div class="quick-vote-pills">
@@ -393,6 +402,7 @@
 
   <audio id="audio-player" preload="none"></audio>
 
+  <script src="https://www.youtube.com/iframe_api"></script>
   <script src="songs.js"></script>
   <script src="app.js"></script>
 </body>

@@ -925,25 +925,47 @@ kbd {
 
 .clip-controls {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
 }
 
 .clip-mini-btn {
-  padding: 5px 10px;
+  padding: 5px 9px;
   border-radius: 8px;
   border: 1px solid var(--border-hover);
   background: rgba(255, 255, 255, 0.06);
   color: var(--text-main);
   font-family: inherit;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 600;
   cursor: pointer;
   transition: background 0.18s;
 }
 
 .clip-mini-btn:hover {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.chorus-mode-btn {
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-hover);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.18s;
+}
+
+.chorus-mode-btn.active {
+  background: rgba(251, 191, 36, 0.16);
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+  box-shadow: 0 0 14px rgba(251, 191, 36, 0.2);
 }
 
 .champion-cover-wrap.yt-expanded {
