@@ -53,6 +53,10 @@ function persistCache() {
 
 async function fetchYouTubeVideos(song) {
   if (!song) return [];
+  // Prioridade máxima: IDs oficiais já embutidos no songs.js (0ms, funciona 100% na Vercel sem API!)
+  if (Array.isArray(song.ytIds) && song.ytIds.length > 0) {
+    return song.ytIds;
+  }
   if (ytCache.has(song.id)) return ytCache.get(song.id);
   try {
     const suffix = song.category === 'brasil' ? 'clipe oficial' : 'official music video';

@@ -23,7 +23,7 @@ async function fetchIdsForQuery(query) {
   return ids;
 }
 
-export default async function handler(req, res) {
+module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   const q = (req.query?.q || '').toString().trim();
   if (!q) {
